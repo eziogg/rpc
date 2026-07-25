@@ -1,10 +1,5 @@
 @echo off
-cd /d "%~dp0"
-if not exist "dist\app.js" (
-    echo Building...
-    call npm run build-app
-)
-echo Starting Google Antigravity Discord RPC...
-start "" /min node "%~dp0dist\app.js"
-echo Done. Check your Discord status.
+echo This extension now runs as a VS Code extension (dist/extension.js).
+echo Reload the extension host / restart VS Code to apply changes.
+echo The standalone app.js runner has been removed.
 pause

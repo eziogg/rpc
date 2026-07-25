@@ -42,30 +42,11 @@ async function main() {
 			esbuildProblemMatcherPlugin,
 		],
 	});
-	const appCtx = await esbuild.context({
-		entryPoints: [
-			'src/app.ts'
-		],
-		bundle: true,
-		format: 'cjs',
-		minify: production,
-		sourcemap: !production,
-		sourcesContent: false,
-		platform: 'node',
-		outfile: 'dist/app.js',
-		logLevel: 'silent',
-		plugins: [
-			esbuildProblemMatcherPlugin,
-		],
-	});
 	if (watch) {
 		await ctx.watch();
-		await appCtx.watch();
 	} else {
 		await ctx.rebuild();
 		await ctx.dispose();
-		await appCtx.rebuild();
-		await appCtx.dispose();
 	}
 }
 

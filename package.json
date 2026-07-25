@@ -29,7 +29,7 @@
       "properties": {
         "google-antigravity-discord-rpc.clientId": {
           "type": "string",
-          "default": "1528577045490303206",
+          "default": "1528793003467214868",
           "description": "Discord application Client ID used for rich presence."
         },
         "google-antigravity-discord-rpc.enabled": {
@@ -63,10 +63,7 @@
     "check-types": "tsc --noEmit",
     "lint": "eslint src",
     "test": "vscode-test",
-    "build-app": "node esbuild.js --production",
-    "start": "node run-background.js",
-    "stop": "node stop-background.js",
-    "run": "node dist/app.js"
+    "build": "node esbuild.js --production"
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
